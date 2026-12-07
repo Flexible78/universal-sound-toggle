@@ -48,9 +48,17 @@ C-Media/ASUS (которого здесь нет). Поэтому старое �
 
 ## Установка
 
+**Как пользователь** — скачать готовый архив:
+
+1. [`UniversalSoundToggle-Portable.zip`](https://github.com/Flexible78/universal-sound-toggle/releases/latest/download/UniversalSoundToggle-Portable.zip)
+2. Распаковать и запустить `Install.cmd`.
+
+**Из исходников:**
+
 ```powershell
 ./build.ps1        # компиляция (компилятор csc уже есть в Windows, SDK не нужен)
 ./install.ps1      # копирование в %LOCALAPPDATA%\Programs\UniversalSoundToggle + ярлыки
+./package.ps1      # собрать portable-архив для передачи другому человеку
 ```
 
 Права администратора не требуются: всё пишется в профиль пользователя.
